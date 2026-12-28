@@ -1,11 +1,11 @@
 {
-  "version": "0.4.5",
-  "notes": "The app can now update itself: Menu, “Check for updates”\n---\nL’application se met à jour toute seule : Menu, « Mises à jour »",
-  "pub_date": "2026-12-28T18:12:40Z",
+  "version": "0.5.0",
+  "notes": "One big studio: sponsor pages, transitions, podium and hall screen\nA different transition for each change of scene\nYour own podium: shape, colours, pieces and confetti\n36 tie-breaks and a clearer set-up in five tabs\n---\nUn grand studio : pages des sponsors, transitions, podium et écran de salle\nUne transition différente pour chaque changement de scène\nVotre propre podium : forme, couleurs, pièces et confettis\n36 départages et des réglages plus clairs en cinq onglets",
+  "pub_date": "2026-12-28T23:32:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MHlUQzhETTNucjJnN0pyejUyU1IrVFlzZGlqUTkrd3JsM0ZMWXVVS005dUtxM2huN2F0d1R5N2h4MGZLUWtOUFNaU0laZy9ONHdkVHdqaWVSNkZ3dlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgxNTYwCWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjQuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUKaWJoUnN0Q3BMWnpmOU5NY044RjArVG1oM09xQkRFeEpaS3JmOTV4eUJkRWV3STU5bW84SUE0cUd6RGE4OWZ5QkdqS2J3TkZ5RlNsNXUyNkxjYXNnRGc9PQo=",
-      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.4.5/CKC-Club-Manager_0.4.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDVYTXBmaUo0Znp1aFB5MERZSWZFTXhvWG9ZMXc5RHhkT1pYeXl0ZGw5dm9XYk11OHpKdHdEVzNFaHM4ZWJZTFordjBHTVc3RHhGSWtuck9McDVHRWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAwMTA2CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKLzk5am9CaWdGSUFDZEYzeWxIb010UE90N2hGVEpVVHJadTVReFdJdDdYSEl0cVQ2Y3pLTUJHVEVodjVzL0x3bFN5MWREYTNGWGhjdWZ5VHdEeHBHQUE9PQo=",
+      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.5.0/CKC-Club-Manager_0.5.0_x64-setup.exe"
     }
   }
 }
