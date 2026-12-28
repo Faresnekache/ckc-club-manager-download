@@ -43,6 +43,8 @@ Start from a design, add logos, pictures and text, and choose how each one moves
 2. Close Club Manager if it is open, then run the file. Your tournaments stay as they are.
 3. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. Do this only for the file from the link above.
 
+To update later, open **Menu**, then **Check for updates**. The app downloads the new version, installs it and opens again by itself.
+
 New to the app? Open **Menu**, then **Videos**: 17 short films show every step. You can also practise with a test tournament that invents its own players.
 
 Tournaments are saved on the computer after every click. Without internet the app keeps working; only the website, the phones and the FIDE list download need it.

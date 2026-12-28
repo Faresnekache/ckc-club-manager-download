@@ -43,6 +43,8 @@ Partez d’un modèle, ajoutez des logos, des images et du texte, et choisissez 
 2. Fermez Club Manager s’il est ouvert, puis lancez le fichier. Vos tournois restent en place.
 3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez **Informations complémentaires**, puis **Exécuter quand même**. Faites-le seulement pour le fichier du lien ci-dessus.
 
+Pour les versions suivantes, ouvrez **Menu**, puis **Mises à jour**. L’application télécharge la nouvelle version, l’installe et se rouvre toute seule.
+
 Vous découvrez l’application ? Ouvrez **Menu**, puis **Vidéos** : 17 petits films montrent chaque étape. Vous pouvez aussi vous exercer avec un tournoi de test qui invente ses propres joueurs.
 
 Les tournois sont enregistrés sur l’ordinateur après chaque clic. Sans internet, l’application continue de marcher ; seuls le site, les téléphones et le téléchargement de la liste FIDE en ont besoin.
