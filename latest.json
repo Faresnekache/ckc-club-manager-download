@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "One big studio: sponsor pages, transitions, podium and hall screen\nA different transition for each change of scene\nYour own podium: shape, colours, pieces and confetti\n36 tie-breaks and a clearer set-up in five tabs\n---\nUn grand studio : pages des sponsors, transitions, podium et écran de salle\nUne transition différente pour chaque changement de scène\nVotre propre podium : forme, couleurs, pièces et confettis\n36 départages et des réglages plus clairs en cinq onglets",
-  "pub_date": "2026-12-28T23:32:21Z",
+  "version": "0.5.1",
+  "notes": "Prizes, written once\nPrizes from the website\nA copy on the website\nThe golden ticket\nCertificates\nHighlights\nVideos and moving pictures\nA message for everyone\nSound\nThemes, just for fun\nMy looks\nFind your table\nThe studio stays open\nDrop a picture on the page\nTake the whole studio with you\nSofter light\n---\nLes prix, écrits une fois\nLes prix du site\nUne copie sur le site\nLe ticket d’or\nDiplômes\nTemps forts\nVidéos et images animées\nUn message pour tous\nDu son\nDes thèmes, pour rire\nMes styles\nTrouvez votre table\nLe studio reste ouvert\nDéposez une image sur la page\nEmportez tout le studio\nUne lumière plus douce",
+  "pub_date": "2026-12-29T19:22:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDVYTXBmaUo0Znp1aFB5MERZSWZFTXhvWG9ZMXc5RHhkT1pYeXl0ZGw5dm9XYk11OHpKdHdEVzNFaHM4ZWJZTFordjBHTVc3RHhGSWtuck9McDVHRWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAwMTA2CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKLzk5am9CaWdGSUFDZEYzeWxIb010UE90N2hGVEpVVHJadTVReFdJdDdYSEl0cVQ2Y3pLTUJHVEVodjVzL0x3bFN5MWREYTNGWGhjdWZ5VHdEeHBHQUE9PQo=",
-      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.5.0/CKC-Club-Manager_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDlpY0xXcFd3SWFTTEM3TlNqa09ZMTgrQlBseFFvQVVwS1k2eG8zUWJ1bWhaaTMzK2ZGdkxGdGF4b0dBY1ZBQkhhakRCK3VZdnBjemxBYm5rVE5JYUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTcyMTQ4CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEKQUlCK1RVcHpkdG5tU3I2YWw1eUNEdDhiNHNUMTRmNjFrMTlOQy9OUm9xcVd5aHpnSmF0NG95aFN1bGRhaWNBcllKRHZrQWV0WHdaTmNKaHlCMWtKQlE9PQo=",
+      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.5.1/CKC-Club-Manager_0.5.1_x64-setup.exe"
     }
   }
 }
