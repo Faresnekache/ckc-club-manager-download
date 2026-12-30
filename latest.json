@@ -1,11 +1,11 @@
 {
-  "version": "0.5.1",
-  "notes": "Prizes, written once\nPrizes from the website\nA copy on the website\nThe golden ticket\nCertificates\nHighlights\nVideos and moving pictures\nA message for everyone\nSound\nThemes, just for fun\nMy looks\nFind your table\nThe studio stays open\nDrop a picture on the page\nTake the whole studio with you\nSofter light\n---\nLes prix, écrits une fois\nLes prix du site\nUne copie sur le site\nLe ticket d’or\nDiplômes\nTemps forts\nVidéos et images animées\nUn message pour tous\nDu son\nDes thèmes, pour rire\nMes styles\nTrouvez votre table\nLe studio reste ouvert\nDéposez une image sur la page\nEmportez tout le studio\nUne lumière plus douce",
-  "pub_date": "2026-12-29T19:22:38Z",
+  "version": "0.5.2",
+  "notes": "Faster updates\nLock the program\nFrutiger Aero is light now\nTwo more themes\n---\nDes mises à jour plus rapides\nVerrouiller le logiciel\nFrutiger Aero est léger\nDeux thèmes de plus",
+  "pub_date": "2026-12-29T21:00:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDlpY0xXcFd3SWFTTEM3TlNqa09ZMTgrQlBseFFvQVVwS1k2eG8zUWJ1bWhaaTMzK2ZGdkxGdGF4b0dBY1ZBQkhhakRCK3VZdnBjemxBYm5rVE5JYUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTcyMTQ4CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEKQUlCK1RVcHpkdG5tU3I2YWw1eUNEdDhiNHNUMTRmNjFrMTlOQy9OUm9xcVd5aHpnSmF0NG95aFN1bGRhaWNBcllKRHZrQWV0WHdaTmNKaHlCMWtKQlE9PQo=",
-      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.5.1/CKC-Club-Manager_0.5.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDFGQmh1YURRNFZCaktCTU1Yb2FKMnFidlZmanJnTmxFU2tBUmlGN2JnT28zQitOcXJWT3NTWUNydW1CNkMyOWFrMzJRYWY5RE9ZYjZmY1BzeCtyYndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3ODc5CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIKUEQwZE81UldPbmI4dXpyNWIwb0UvOGg3TmthNmlEL3FpMVVzWEdHSUVuamJyVFBkMHRxQU1Ddmc0cGgxMjRXTTFtRFRDRnYvVmFCRmo0R3lxQ3JVQUE9PQo=",
+      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.5.2/CKC-Club-Manager_0.5.2_x64-setup.exe"
     }
   }
 }
