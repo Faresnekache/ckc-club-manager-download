@@ -8,22 +8,37 @@ Club Manager runs a chess tournament from the first player to the podium. One Wi
 
 ## What it does
 
-- **Pairs every round** by the FIDE Dutch Swiss rules, with byes, late arrivals, withdrawals and the usual tie-breaks.
+- **Pairs every round** by the FIDE Dutch Swiss rules, with byes, late arrivals, withdrawals and 36 tie-breaks to choose from.
 - **Adds players quickly:** type a name, import an Excel list, or look players up in the FIDE list without internet.
 - **Works with the club website:** the players who are present arrive in the app with one code.
 - **Takes results from phones.** The computer has the last word.
-- **Fills the hall screen:** countdown, pairings, live results, standings and podium.
+- **Shares the tables among the phones,** new for each round, and shows which tables are still missing.
+- **Fills up to four hall screens:** names from A to Z, countdown, pairings, live results, standings and podium. Two screens with the pairings share out the tables.
 - **Thanks the sponsors** with animated pages from the built-in studio.
-- **Prints** pairings, standings and result slips.
+- **Prints** pairings, standings, result slips, table numbers and QR codes.
+- **Prevents mistakes:** a ready check before the day, a comparison with the paper before the next round, and a lock for when you leave the computer.
 - **Moves tournaments** to Swiss-Manager and back.
 
 It is made for unrated club tournaments. Rated events can be moved to Swiss-Manager.
+
+## What’s new in 0.6
+
+- **Up to four hall screens,** each with its own content.
+- **Are you on the list?** All names from A to Z before round 1.
+- **It runs by itself:** pairings, start and break follow the clock and the results.
+- **Each phone has its own tables,** shared out again for each round.
+- **Compare with the paper** before the next round.
+- **Table numbers and QR codes** to print.
+- **Ready check** before the day, and a **trial run** that plays a whole tournament by itself.
+- **Shorter menus:** what you use every round comes first.
 
 ## The hall screen
 
 ![Four views of the hall screen: countdown, pairings with the time left, podium and sponsors](docs/hall-en.png)
 
-Choose what it shows from the app, or let it follow the tournament by itself.
+Choose what it shows from the app, or let it follow the tournament by itself: the pairings stay up while the clock runs, a big screen says when it starts, and the break begins after the last result.
+
+![Three hall screens: the names from A to Z, the pairings with the time left, and the start of the tournament](docs/screens-en.jpg)
 
 ## Results from a phone
 
@@ -31,11 +46,11 @@ Choose what it shows from the app, or let it follow the tournament by itself.
 
 An organiser scans the QR code, logs in, and waits to be allowed on the computer. After each game they tap the winner and show the screen to both players. The result is on the computer within seconds.
 
-## The sponsor studio
+## The studio
 
-![The sponsor studio with its ready-made designs](docs/studio-en.jpg)
+![The studio: podium looks on the left, the hall screen in the middle, the settings on the right](docs/studio-en.jpg)
 
-Start from a design, add logos, pictures and text, and choose how each one moves.
+One place for everything the hall sees: sponsor pages, the transition for each change of scene, the podium, and the colours. Start from a ready-made design and change what you like.
 
 ## Install
 
@@ -43,9 +58,11 @@ Start from a design, add logos, pictures and text, and choose how each one moves
 2. Close Club Manager if it is open, then run the file. Your tournaments stay as they are.
 3. If Windows shows “Windows protected your PC”, click **More info**, then **Run anyway**. Do this only for the file from the link above.
 
-To update later, open **Menu**, then **Check for updates**. The app downloads the new version, installs it and opens again by itself.
+To update later, open **Menu**, **Settings**, then **Check for updates**. The app downloads the new version, installs it and opens again by itself.
 
-New to the app? Open **Menu**, then **Videos**: 17 short films show every step. You can also practise with a test tournament that invents its own players.
+New to the app? Open **Menu**, **Help**, then **Videos**: 17 short films show every step. In the same place, **Trial run** plays a whole invented tournament up to the podium while you watch.
+
+Before a tournament, **Menu**, **Ready check** tells you if the printer, the internet, the hall screens, the phones and the backup are ready.
 
 Tournaments are saved on the computer after every click. Without internet the app keeps working; only the website, the phones and the FIDE list download need it.
 

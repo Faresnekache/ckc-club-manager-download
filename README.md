@@ -8,22 +8,35 @@ Club Manager mène un tournoi d’échecs du premier joueur jusqu’au podium. U
 
 ## Ce qu’elle fait
 
-- **Apparie chaque ronde** selon les règles suisses de la FIDE (système hollandais), avec exempts, retards, abandons et départages habituels.
+- **Apparie chaque ronde** selon les règles suisses de la FIDE (système hollandais), avec exempts, retards, abandons et 36 départages au choix.
 - **Ajoute vite les joueurs :** tapez un nom, importez une liste Excel, ou cherchez dans la liste FIDE sans internet.
 - **Travaille avec le site du club :** les joueurs présents arrivent dans l’application avec un seul code.
 - **Reçoit les résultats des téléphones.** L’ordinateur a le dernier mot.
-- **Anime l’écran de salle :** compte à rebours, appariements, résultats en direct, classement et podium.
+- **Répartit les tables entre les téléphones,** à nouveau à chaque ronde, et montre les tables qui manquent encore.
+- **Anime jusqu’à quatre écrans de salle :** noms de A à Z, compte à rebours, appariements, résultats en direct, classement et podium. Deux écrans avec les appariements se partagent les tables.
 - **Remercie les sponsors** avec des pages animées, créées dans le studio intégré.
-- **Imprime** les appariements, le classement et les feuilles de résultat.
+- **Imprime** les appariements, le classement, les feuilles de résultat, les numéros de table et les QR codes.
+- **Évite les erreurs :** une vérification avant le jour J, une comparaison avec le papier avant la ronde suivante, et un verrou quand vous quittez l’ordinateur.
 - **Passe les tournois** vers Swiss-Manager, aller et retour.
 
 Elle est faite pour les tournois de club non homologués. Les tournois homologués peuvent passer dans Swiss-Manager.
+
+## Nouveau dans la version 0.6
+
+- **Jusqu’à quatre écrans de salle,** chacun avec son contenu.
+- **Es-tu sur la liste ?** Tous les noms de A à Z avant la ronde 1.
+- **Ça avance tout seul :** appariements, départ et pause suivent l’heure et les résultats.
+- **Chaque téléphone a ses tables,** réparties à nouveau à chaque ronde.
+- **Comparer avec le papier** avant la ronde suivante.
+- **Numéros de table et QR codes** à imprimer.
+- **Tout est prêt ?** avant le jour J, et un **tournoi d’essai** qui se joue tout seul.
+- **Des menus plus courts :** ce qui sert à chaque ronde vient en premier.
 
 ## L’écran de salle
 
 ![Quatre vues de l’écran de salle : compte à rebours, appariements avec le temps restant, podium et sponsors](docs/hall-fr.png)
 
-Choisissez dans l’application ce qu’il montre, ou laissez-le suivre le tournoi tout seul.
+Choisissez dans l’application ce qu’il montre, ou laissez-le suivre le tournoi tout seul : les appariements restent affichés pendant le compte à rebours, un grand écran annonce le départ, et la pause commence après le dernier résultat.
 
 ## Les résultats depuis un téléphone
 
@@ -31,23 +44,11 @@ Choisissez dans l’application ce qu’il montre, ou laissez-le suivre le tourn
 
 Un organisateur scanne le QR code, se connecte, et attend d’être autorisé sur l’ordinateur. Après chaque partie, il touche le gagnant et montre l’écran aux deux joueurs. Le résultat est sur l’ordinateur en quelques secondes.
 
-## Le studio des sponsors
+## Le studio
 
-![Le studio des sponsors et ses modèles prêts à l’emploi](docs/studio-fr.jpg)
+![Le studio : styles de podium à gauche, écran de salle au milieu, réglages à droite](docs/studio-fr.jpg)
 
-Partez d’un modèle, ajoutez des logos, des images et du texte, et choisissez le mouvement de chacun.
-
-## Installer
-
-1. Téléchargez le fichier d’installation avec le lien ci-dessus.
-2. Fermez Club Manager s’il est ouvert, puis lancez le fichier. Vos tournois restent en place.
-3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez **Informations complémentaires**, puis **Exécuter quand même**. Faites-le seulement pour le fichier du lien ci-dessus.
-
-Pour les versions suivantes, ouvrez **Menu**, puis **Mises à jour**. L’application télécharge la nouvelle version, l’installe et se rouvre toute seule.
-
-Vous découvrez l’application ? Ouvrez **Menu**, puis **Vidéos** : 17 petits films montrent chaque étape. Vous pouvez aussi vous exercer avec un tournoi de test qui invente ses propres joueurs.
-
-Les tournois sont enregistrés sur l’ordinateur après chaque clic. Sans internet, l’application continue de marcher ; seuls le site, les téléphones et le téléchargement de la liste FIDE en ont besoin.
+Un seul endroit pour tout ce que voit la salle : les pages des sponsors, la transition de chaque changement de scène, le podium et les couleurs. Partez d’un modèle prêt et changez ce que vous voulez.
 
 ## Droits d’auteur
 
