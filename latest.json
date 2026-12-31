@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
-  "notes": "Faster updates\nLock the program\nFrutiger Aero is light now\nTwo more themes\n---\nDes mises à jour plus rapides\nVerrouiller le logiciel\nFrutiger Aero est léger\nDeux thèmes de plus",
-  "pub_date": "2026-12-29T21:00:07Z",
+  "version": "0.6.0",
+  "notes": "Up to four hall screens\nAre you on the list?\nIt runs by itself\nEach phone has its own tables\nCompare with the paper\nTable numbers and QR codes\nReady check and trial run\nShorter menus\n---\nJusqu’à quatre écrans de salle\nEs-tu sur la liste ?\nÇa avance tout seul\nChaque téléphone a ses tables\nComparer avec le papier\nNuméros de table et QR codes\nTout est prêt ? et Tournoi d’essai\nDes menus plus courts",
+  "pub_date": "2026-12-31T19:37:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDFGQmh1YURRNFZCaktCTU1Yb2FKMnFidlZmanJnTmxFU2tBUmlGN2JnT28zQitOcXJWT3NTWUNydW1CNkMyOWFrMzJRYWY5RE9ZYjZmY1BzeCtyYndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3ODc5CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIKUEQwZE81UldPbmI4dXpyNWIwb0UvOGg3TmthNmlEL3FpMVVzWEdHSUVuamJyVFBkMHRxQU1Ddmc0cGgxMjRXTTFtRFRDRnYvVmFCRmo0R3lxQ3JVQUE9PQo=",
-      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.5.2/CKC-Club-Manager_0.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDRpeXVmckNJdzlFR2dPblB0VWtZMDdMeSt1VlVEYTgvalFyTlpVSEdkTFBqNW9wcWFrY0dSb3pSWm9hMEMyU0NtSElOZ09MWGZoQmExMDdIL256V2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ1NzU3CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKU2xJVGtkclYvNGZMUmdRNHh2Slg5OFpCUUhzZDgzN1hMN3gyclIyUFMwdit2b1BXZmVGaDN5RmxOdUEyc25iVnVMM1FnU2twaUtRdUpjaVZ5VWNvQVE9PQo=",
+      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.6.0/CKC-Club-Manager_0.6.0_x64-setup.exe"
     }
   }
 }
