@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "Up to four hall screens\nAre you on the list?\nIt runs by itself\nEach phone has its own tables\nCompare with the paper\nTable numbers and QR codes\nReady check and trial run\nShorter menus\n---\nJusqu’à quatre écrans de salle\nEs-tu sur la liste ?\nÇa avance tout seul\nChaque téléphone a ses tables\nComparer avec le papier\nNuméros de table et QR codes\nTout est prêt ? et Tournoi d’essai\nDes menus plus courts",
-  "pub_date": "2026-12-31T19:37:31Z",
+  "version": "0.7.0",
+  "notes": "Call your team\nA player is missing\nMistakes come to you\nPhones without internet\nPlayoff\nNew formats\nMore for the hall\nFor the live stream\nBefore and after",
+  "pub_date": "2027-01-01T01:07:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MDRpeXVmckNJdzlFR2dPblB0VWtZMDdMeSt1VlVEYTgvalFyTlpVSEdkTFBqNW9wcWFrY0dSb3pSWm9hMEMyU0NtSElOZ09MWGZoQmExMDdIL256V2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ1NzU3CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKU2xJVGtkclYvNGZMUmdRNHh2Slg5OFpCUUhzZDgzN1hMN3gyclIyUFMwdit2b1BXZmVGaDN5RmxOdUEyc25iVnVMM1FnU2twaUtRdUpjaVZ5VWNvQVE9PQo=",
-      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.6.0/CKC-Club-Manager_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROXNycTRkYlQ5MCtXQnpMeVZJclNVdFkrYlhXS0EvS1hRMHg3QlNuRTMzM2xJZGxGbHBUR3E0RG5ZNlBoa2U0MzZEMzE2bU14My9ER21vRGEyRGU2VmxJY1FOeHk0Y0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY1NTY2CWZpbGU6Q2FwaXRhbCBLbmlnaHRzIENsdWIgTWFuYWdlcl8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKQ1JJaW0rVy9vR1ZaenpwcjB1TDhCWHhJZmRzeWx6YzlJM052bHBzTTYrVTdRVFBBVXZkNHBXZmlwamZTd2NpQ2s4NDRNMjU2QnZNWFcwV1d6SEhuQXc9PQo=",
+      "url": "https://github.com/Faresnekache/ckc-club-manager-download/releases/download/v0.7.0/CKC-Club-Manager_0.7.0_x64-setup.exe"
     }
   }
 }
