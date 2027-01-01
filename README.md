@@ -8,7 +8,7 @@ Club Manager mène un tournoi d’échecs du premier joueur jusqu’au podium. U
 
 ## Ce qu’elle fait
 
-- **Apparie chaque ronde** selon les règles suisses de la FIDE (système hollandais), avec exempts, retards, abandons et 36 départages au choix.
+- **Apparie chaque ronde** selon les règles suisses de la FIDE (système hollandais), en tous contre tous ou en élimination directe, avec exempts, retards, abandons et 36 départages au choix.
 - **Ajoute vite les joueurs :** tapez un nom, importez une liste Excel, ou cherchez dans la liste FIDE sans internet.
 - **Travaille avec le site du club :** les joueurs présents arrivent dans l’application avec un seul code.
 - **Reçoit les résultats des téléphones.** L’ordinateur a le dernier mot.
@@ -21,16 +21,17 @@ Club Manager mène un tournoi d’échecs du premier joueur jusqu’au podium. U
 
 Elle est faite pour les tournois de club non homologués. Les tournois homologués peuvent passer dans Swiss-Manager.
 
-## Nouveau dans la version 0.6
+## Nouveau dans la version 0.7
 
-- **Jusqu’à quatre écrans de salle,** chacun avec son contenu.
-- **Es-tu sur la liste ?** Tous les noms de A à Z avant la ronde 1.
-- **Ça avance tout seul :** appariements, départ et pause suivent l’heure et les résultats.
-- **Chaque téléphone a ses tables,** réparties à nouveau à chaque ronde.
-- **Comparer avec le papier** avant la ronde suivante.
-- **Numéros de table et QR codes** à imprimer.
-- **Tout est prêt ?** avant le jour J, et un **tournoi d’essai** qui se joue tout seul.
-- **Des menus plus courts :** ce qui sert à chaque ronde vient en premier.
+- **Appeler l’équipe :** faire sonner le téléphone d’un organisateur avec une consigne courte et voir qui l’a lue. Les organisateurs peuvent appeler l’arbitre.
+- **Un joueur manque :** son nom sur l’écran de salle, et l’application dit quelle pendule lancer.
+- **Les erreurs viennent à vous :** « mon résultat est faux » depuis le téléphone d’un joueur, les résultats étranges, les tables qui traînent, et qui a changé quoi.
+- **Des téléphones sans internet,** par le Wi-Fi de l’ordinateur.
+- **Départage** quand la première place est à égalité parfaite, à deux joueurs ou plus.
+- **Nouvelles formules :** tous contre tous, et élimination directe.
+- **Plus pour la salle :** les deux premiers face à face, qui peut encore gagner le ticket, l’histoire de la ronde, le règlement, un tirage au sort et une carte des wilayas.
+- **Un bandeau pour OBS** avec la ronde, la pendule, les premiers et les sponsors.
+- **Des feux verts** avant la ronde 1, une dernière vérification avant le podium, et un clic pour reprendre après une panne.
 
 ## L’écran de salle
 

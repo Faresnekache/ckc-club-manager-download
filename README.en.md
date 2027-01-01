@@ -8,7 +8,7 @@ Club Manager runs a chess tournament from the first player to the podium. One Wi
 
 ## What it does
 
-- **Pairs every round** by the FIDE Dutch Swiss rules, with byes, late arrivals, withdrawals and 36 tie-breaks to choose from.
+- **Pairs every round** by the FIDE Dutch Swiss rules, or everyone against everyone, or knockout, with byes, late arrivals, withdrawals and 36 tie-breaks to choose from.
 - **Adds players quickly:** type a name, import an Excel list, or look players up in the FIDE list without internet.
 - **Works with the club website:** the players who are present arrive in the app with one code.
 - **Takes results from phones.** The computer has the last word.
@@ -21,16 +21,17 @@ Club Manager runs a chess tournament from the first player to the podium. One Wi
 
 It is made for unrated club tournaments. Rated events can be moved to Swiss-Manager.
 
-## What’s new in 0.6
+## What’s new in 0.7
 
-- **Up to four hall screens,** each with its own content.
-- **Are you on the list?** All names from A to Z before round 1.
-- **It runs by itself:** pairings, start and break follow the clock and the results.
-- **Each phone has its own tables,** shared out again for each round.
-- **Compare with the paper** before the next round.
-- **Table numbers and QR codes** to print.
-- **Ready check** before the day, and a **trial run** that plays a whole tournament by itself.
-- **Shorter menus:** what you use every round comes first.
+- **Call your team:** ring a helper’s phone with a short order and see who has read it. Helpers can call the arbiter.
+- **A player is missing:** their name on the hall screen, and the app tells you whose clock to start.
+- **Mistakes come to you:** “my result is wrong” from a player’s phone, strange results, tables that take long, and who changed what.
+- **Phones without internet,** over the Wi-Fi of the computer.
+- **Playoff** when first place is a perfect tie, for two players or more.
+- **New formats:** everyone against everyone, and knockout.
+- **More for the hall:** the top two face to face, who can still win the ticket, the story of the round, the rules, a lucky draw and a map of the wilayas.
+- **A strip for OBS** with the round, the clock, the leaders and the sponsors.
+- **Green lights** before round 1, a last check before the podium, and one click to go on after a crash.
 
 ## The hall screen
 
