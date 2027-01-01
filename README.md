@@ -23,6 +23,8 @@ Elle est faite pour les tournois de club non homologués. Les tournois homologu�
 
 ## Nouveau dans la version 0.7
 
+- **Cartes de table :** six modèles avec le numéro de table et un QR code qui ne change jamais, sur papier ou dans un fichier pour un imprimeur.
+- **Messages de l’écran de salle :** un son à chaque nouveau message, un clic pour l’effacer, et il part tout seul après 20 secondes.
 - **Appeler l’équipe :** faire sonner le téléphone d’un organisateur avec une consigne courte et voir qui l’a lue. Les organisateurs peuvent appeler l’arbitre.
 - **Un joueur manque :** son nom sur l’écran de salle, et l’application dit quelle pendule lancer.
 - **Les erreurs viennent à vous :** « mon résultat est faux » depuis le téléphone d’un joueur, les résultats étranges, les tables qui traînent, et qui a changé quoi.

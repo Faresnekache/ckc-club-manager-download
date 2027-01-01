@@ -23,6 +23,8 @@ It is made for unrated club tournaments. Rated events can be moved to Swiss-Mana
 
 ## What’s new in 0.7
 
+- **Table cards:** six designs with the table number and a QR code that never changes, on paper or as a file for a print shop.
+- **Hall screen messages:** a sound for each new message, one click to clear it, and it goes by itself after 20 seconds.
 - **Call your team:** ring a helper’s phone with a short order and see who has read it. Helpers can call the arbiter.
 - **A player is missing:** their name on the hall screen, and the app tells you whose clock to start.
 - **Mistakes come to you:** “my result is wrong” from a player’s phone, strange results, tables that take long, and who changed what.
